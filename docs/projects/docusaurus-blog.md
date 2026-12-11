@@ -17,7 +17,7 @@ Checkout this repository to see the code/implementation
 ## Quickstart
 
 1. Create a new repository from the Developr Akademie Docusaurus template
-    - Go to "<https://github.com/spmse/dev-blog-template>"
+    - Go to [https://github.com/spmse/dev-blog-template](https://github.com/spmse/dev-blog-template)
     - In the top left, Click on the green button "Use this template" then "Create a new repository"
     - Gives the repository a unique name and fill out a description, for example "This is my first Docusaurus developer Blog project!"
     - Your new repository should now be ready to be worked on
