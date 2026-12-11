@@ -1,10 +1,8 @@
 # Python Variables
 
-In python, you can use variables to store your data to be reused in multiple places in your code. 
+In python, you can use variables to store your data to be reused in multiple places in your code.
 
 ## Table Of Contents
-
-
 
 ## Quickstart
 
@@ -66,4 +64,3 @@ pip freeze -r fileName.txt
 ```bash
 pip install -r fileName.txt
 ```
-

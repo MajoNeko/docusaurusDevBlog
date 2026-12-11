@@ -4,8 +4,6 @@ Basics of python programming
 
 ## Table Of Contents
 
-
-
 ## Quickstart
 
 1. - Make sure you have the latest stable python installed on your system. In the case of linux it should already be isntalled. On Windows, go to python.org and install the latest, stable version.
@@ -55,6 +53,7 @@ pip uninstall packageName
 ```bash
 pip freeze
 ```
+
 This will provide you with a list of package names and their installed versions
 
 4. To avoid having to install packages one by one, you can create a requirements.txt from the freeze command to use to batch install packages:
@@ -68,4 +67,3 @@ pip freeze -r fileName.txt
 ```bash
 pip install -r fileName.txt
 ```
-
