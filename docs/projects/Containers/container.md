@@ -141,4 +141,4 @@ loaclhost:4321
 
 ## Other Resources
 
-You can find documentation on creating Dockerfiles here: <https://docs.docker.com/reference/dockerfile> and specific docker commands here: <https://docs.docker.com/reference/cli/docker/>
+You can find documentation on creating Dockerfiles here:  [https://docs.docker.com/reference/dockerfile](https://docs.docker.com/reference/dockerfile) and specific docker commands here:  [https://docs.docker.com/reference/cli/docker/](https://docs.docker.com/reference/cli/docker/)
