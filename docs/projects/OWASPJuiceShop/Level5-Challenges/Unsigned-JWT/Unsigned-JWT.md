@@ -1,6 +1,6 @@
 # Unsigned JWT
 
-loom video: [watch the walkthrough](https://www.loom.com/share/9ec4b0c68aa343b0a5ef8d16cec4778d)
+[Loom video](https://www.loom.com/share/9ec4b0c68aa343b0a5ef8d16cec4778d)
 
 ## Vulnerable Components
 

@@ -1,6 +1,6 @@
 # Extra Language
 
-Loom video: [watch the walkthrough](https://www.loom.com/share/74a9b33e16504a2c91d6dcd67435d78d)
+[Loom video](https://www.loom.com/share/74a9b33e16504a2c91d6dcd67435d78d)
 
 ## Broken Anti Automation
 

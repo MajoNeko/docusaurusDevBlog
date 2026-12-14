@@ -1,6 +1,6 @@
 # Blockchain Hype
 
-Loom video: <https://www.loom.com/share/c5ecd4fd4d764aa59328a512f1703825>
+[Loom video](https://www.loom.com/share/c5ecd4fd4d764aa59328a512f1703825)
 
 ## Security through Obscurity
 
