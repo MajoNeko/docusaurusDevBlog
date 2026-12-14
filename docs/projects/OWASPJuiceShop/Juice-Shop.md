@@ -43,6 +43,7 @@ Before you can setup the OWASP Juice shop, you need the follwing:
         # if not, install it
         sudo apt install npm
     ```
+
 > [!Note]
 > npm is a packet manager for nodejs
 
@@ -86,14 +87,14 @@ In this section you will find some challenges that have been solved, their pente
 
 ### Level 5 Challenges
 
-- Blockchain Hype:
+- [Blockchain Hype](Level5-Challenges/Blockchain-Hype/Blockchain-hype.md).
 
-- Unsgined JWT token:
+- [Unsgined JWT token](Level5-Challenges/Unsigned-JWT/Unsigned-JWT.md).
 
-- Extra Language:
+- [Extra Language](Level5-Challenges/Extra-Language/Extra-Language.md).
 
 ## Conclusion
 
 ### Congratulations, you have now completed the installation of juice shop
 
-#### You can now start looking through the shop to see how it functions and what vulnerabilities and exploits you can find and learn how to secure your own applications through these challenges.
+#### You can now start looking through the shop to see how it functions and what vulnerabilities and exploits you can find and learn how to secure your own applications through these challenges
