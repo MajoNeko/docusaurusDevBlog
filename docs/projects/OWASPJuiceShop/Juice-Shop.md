@@ -1,5 +1,7 @@
 # OWASP Juice Shop Setup
 
+[Checklist](docs/checklist.pdf).
+
 Create a test online shop to exploit vulnerabilities for learning purposes
 
 In this walkthrough you will learn how to setup the OWASP Juice Shop that provides several security challenges to learn about exploits and how to secure those vulnerabilities. A few of those challenges will be explained in this section, with the corresponding pentest report.
