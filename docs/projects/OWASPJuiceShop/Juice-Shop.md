@@ -79,7 +79,7 @@ After installation is complete, start juice shop with the following command:
 start 
 ```
 
-Once you see "Server listening on port 3000" you can access Juice shop at <http://127.0.0.1:3000> or <http://localhost:3000>.
+Once you see "Server listening on port 3000" you can access Juice shop at `http://127.0.0.1:3000` or `http://localhost:3000`.
 
 ## Example Challenges
 
