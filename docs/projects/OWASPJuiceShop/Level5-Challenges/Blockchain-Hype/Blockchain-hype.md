@@ -1,5 +1,7 @@
 # Blockchain Hype
 
+Loom video: https://www.loom.com/share/c5ecd4fd4d764aa59328a512f1703825
+
 ## Security through Obscurity
 
 The Blockchain Hype Juice shop challenge requires you to learn about a token sale, before its official announcement. This entails gaining access to an encrypted file that has been left on an accessible ftp directory, decrypting it and gaining access to the token sale link.
@@ -32,7 +34,7 @@ The token sale document is stored in a web reachable directory as ciphertext, be
 
     ```
 
-2. Decompile and extract the parameters
+2. Decompile and extract the parameters using python decompiler ( must be clones and insatalled from ):
 
     ```bash
 

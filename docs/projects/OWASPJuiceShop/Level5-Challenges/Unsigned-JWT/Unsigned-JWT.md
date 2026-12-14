@@ -1,10 +1,10 @@
 # Unsigned JWT
 
-loom video: https://www.loom.com/share/9ec4b0c68aa343b0a5ef8d16cec4778d
+loom video: <https://www.loom.com/share/9ec4b0c68aa343b0a5ef8d16cec4778d>
 
 ## Vulnerable Components
 
-Forge an essentially unsigned JWT token that impersonates the (non-existing) user "jwtn3d@juice-sh.op".
+Forge an essentially unsigned JWT token that impersonates the (non-existing) user "<jwtn3d@juice-sh.op>".
 
 ## Table of Contents
 
