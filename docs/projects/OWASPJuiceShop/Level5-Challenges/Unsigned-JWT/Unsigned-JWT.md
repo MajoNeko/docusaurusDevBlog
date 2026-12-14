@@ -1,10 +1,10 @@
 # Unsigned JWT
 
-loom video: <https://www.loom.com/share/9ec4b0c68aa343b0a5ef8d16cec4778d>
+loom video: [watch the walkthrough](https://www.loom.com/share/9ec4b0c68aa343b0a5ef8d16cec4778d)
 
 ## Vulnerable Components
 
-Forge an essentially unsigned JWT token that impersonates the (non-existing) user "<jwtn3d@juice-sh.op>".
+Forge an essentially unsigned JWT token that impersonates the (non-existing) user `jwtn3d@juice-sh.op`.
 
 ## Table of Contents
 
@@ -18,13 +18,13 @@ Forge an essentially unsigned JWT token that impersonates the (non-existing) use
 
 ## Process
 
-The token sale document is stored in a web reachable directory as ciphertext, beside the compiled Python script that produced it. Decompiling encrypt.pyc shows default RSA applied to each character independently. Because each character is encrypted on its own, the message space per operation is only 0-255, so encrypting all 256 possible byte values with the public key produces a complete codebook that maps every ciphertext line back to its plaintext character.
+The token verification route reads the alg field from the  untrusted token header and dispatches verification accordingly. When the header declares `none`, the underlying library skips signature checking entirely and the token is accepted as authentic. The application never constrains the set of algorithms it will accepts, so the token itself decides how it is validated.
 
 ### Steps
 
 **Proof of concept:**
 
-1. ![original token](docs/token.png.png)
+1. ![original token](docs/token.png)
 
 2. ![decode token](docs/decodedToken.png)
 

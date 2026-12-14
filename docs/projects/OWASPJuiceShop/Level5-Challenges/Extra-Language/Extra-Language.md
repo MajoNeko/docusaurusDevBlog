@@ -1,10 +1,10 @@
 # Extra Language
 
-Loom video: <https://www.loom.com/share/9ec4b0c68aa343b0a5ef8d16cec4778d>
+Loom video: [watch the walkthrough](https://www.loom.com/share/74a9b33e16504a2c91d6dcd67435d78d)
 
 ## Broken Anti Automation
 
-This challenges requires you to retrieve the language file that never made it into production.
+This challenge requires you to retrieve the language file that never made it into production.
 
 ## Table of Contents
 
@@ -19,7 +19,7 @@ This challenges requires you to retrieve the language file that never made it in
 ## Process
 
 The application serves its translation catalogues from the static directory /assets/i18n/. The client only ever requests the locale codes offered in the language selector, but the static handler resolves any existing filename that matches the requested path, regardless of whether that locale is offered in the interface or referenced anywhere in the application bundle. A translation file for the Klingon locale tlh_AA is present in the deployed build although it is not part of the shipped locale list and has no user-facing entry point.
-Because filenames are predictable and the naming scheme is public (<ISO 639-1>_<ISO 3166-1 alpha-2>.json), the file is discoverable by systematic guessing. No authorisation check, allow-list or routing rule restricts the path to known locales, the only control that could impede discovery is request throttling, which is absent (see F-02).
+Because filenames are predictable and the naming scheme is public (`<ISO 639-1>_<ISO 3166-1 alpha-2>.json`), the file is discoverable by systematic guessing. No authorisation check, allow-list or routing rule restricts the path to known locales, the only control that could impede discovery is request throttling, which is absent (see F-02).
 
 ### Steps
 
@@ -50,7 +50,7 @@ Because filenames are predictable and the naming scheme is public (<ISO 639-1>_<
 
 4. Request the unreleased locale
 
-![Kilngon!](docs/kilngonLang.png)
+![Klingon!](docs/kilngonLang.png)
 
     ```bash
 
@@ -73,4 +73,4 @@ The overall impact and consequences as low to moderate. There is disclosure of c
 3. Serve translation catalogues under content-hashed or otherwise non-guessable filenames, and reference them only from the locale manifest returned to the client.
 4. Verification: re-request /assets/i18n/tlh_AA.json and confirm a 404; confirm that each of the shipped locale codes still returns application/json with HTTP 200; run a 1,000-name enumeration against /assets/i18n/ and confirm zero JSON hits beyond the released set.
 
-A more in depth report can found here: [Extra Lanaguage](Extra-Language-Pentest.md).
+A more in depth report can found here: [Extra Language](Extra-Language-Pentest.md).
