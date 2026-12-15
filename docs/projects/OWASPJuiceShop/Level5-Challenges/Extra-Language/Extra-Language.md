@@ -1,5 +1,11 @@
 # Extra Language
 
+:::tip
+
+> This is for educational purposes only.
+
+:::
+
 [Loom video](https://www.loom.com/share/74a9b33e16504a2c91d6dcd67435d78d)
 
 ## Broken Anti Automation

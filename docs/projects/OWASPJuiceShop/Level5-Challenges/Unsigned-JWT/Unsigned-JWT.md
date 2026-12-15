@@ -1,6 +1,11 @@
 # Unsigned JWT
 
 [Loom video](https://www.loom.com/share/9ec4b0c68aa343b0a5ef8d16cec4778d)
+:::tip
+
+> This is for educational purposes only.
+
+:::
 
 ## Vulnerable Components
 
