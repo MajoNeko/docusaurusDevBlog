@@ -5,6 +5,7 @@ import Layout from '@theme/Layout';
 import HomepageFeatures from '@site/src/components/HomepageFeatures';
 import Heading from '@theme/Heading';
 import { Nav } from '../components/Navbar';
+import Profile from '../components/Profile';
 
 import styles from './index.module.css';
 
@@ -38,6 +39,7 @@ export default function Home(): JSX.Element {
       <HomepageHeader />
       <main>
         <Nav/>
+        <Profile/>
         <HomepageFeatures />
       </main>
     </Layout>
