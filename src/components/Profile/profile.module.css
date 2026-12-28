@@ -1,0 +1,239 @@
+
+/* =====================================================
+   PROFILE SECTION
+   ===================================================== */
+
+.profile {
+  background-color: var(--color-background);
+}
+
+
+/* =====================================================
+   MAIN CONTAINER
+   ===================================================== */
+
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 80px;
+}
+
+
+/* =====================================================
+   PROFILE TEXT
+   ===================================================== */
+
+.profileTextContainer {
+  max-width: 840px;
+  gap: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.profileName {
+  font-size: 88px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.greetText {
+  font-weight: 400;
+  line-height: 120%;
+  font-size: 32px;
+  display: flex;
+  color: var(--color-text-primary);
+}
+
+.role {
+  font-weight: 500;
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: var(--color-text-primary);
+}
+
+.aboutMe {
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 120%;
+  color: var(--color-text-primary);
+}
+
+.highlight {
+  color: var(--ifm-color-primary);
+}
+
+
+/* =====================================================
+   WAVE ANIMATION
+   ===================================================== */
+
+.wave {
+  display: inline-block;
+  transform-origin: 70% 70%;
+  animation: wave 2s ease-in-out 0s infinite normal none running;
+}
+
+@keyframes wave {
+  0%, 60%, 100% {
+    transform: rotate(0deg);
+  }
+
+  10%, 30% {
+    transform: rotate(14deg);
+  }
+
+  20% {
+    transform: rotate(-8deg);
+  }
+
+  40% {
+    transform: rotate(-4deg);
+  }
+
+  50% {
+    transform: rotate(10deg);
+  }
+}
+
+
+/* =====================================================
+   PROFILE IMAGE
+   ===================================================== */
+
+.profileImageContainer {
+  max-width: 500px;
+}
+
+.profileImage {
+  border-radius: 30px;
+  background-color: transparent;
+}
+
+.profileImageMobile {
+  display: none;
+}
+
+
+/* =====================================================
+   PRIMARY BUTTON
+   ===================================================== */
+
+.btn1 {
+  width: fit-content;
+  font-weight: bold;
+  font-size: 20px;
+  line-height: 120%;
+
+  background-color: var(--color-button-primary-background);
+  color: var(--color-button-primary-text);
+
+  border: none;
+  padding: 12px 24px;
+  gap: 10px;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-bottom: 2px;
+}
+
+.btn1:hover {
+  margin-bottom: 0px;
+  text-decoration: none;
+  list-style: none;
+
+  color: var(--color-button-primary-hover-text);
+  background-color: var(--color-button-primary-hover-background);
+
+  border: 1px solid var(--color-button-primary-border);
+}
+
+
+/* =====================================================
+   LARGE SCREENS
+   ===================================================== */
+
+@media (min-width: 2000px) {
+
+  .container {
+    width: 100%;
+    max-width: 2000px;
+    right: 50%;
+    left: 50%;
+    transform: translateX(-50%);
+    position: relative;
+  }
+
+}
+
+
+/* =====================================================
+   MEDIUM / LARGE SCREENS
+   ===================================================== */
+
+@media (max-width: 1800px) {
+
+  .profileTextContainer {
+    max-width: 640px;
+    gap: 20px;
+  }
+
+}
+
+
+/* =====================================================
+   TABLETS
+   ===================================================== */
+
+@media (max-width: 1200px) {
+
+  .profileImageContainer {
+    display: none;
+  }
+
+  .profileImageMobile {
+    display: block;
+    border-radius: 30px;
+    max-width: 300px;
+    width: 100%;
+    margin: 20px 0;
+  }
+
+  .container {
+    height: unset;
+    justify-content: center;
+    padding-bottom: 100px;
+  }
+
+  .profileTextContainer {
+    align-items: center;
+  }
+
+}
+
+
+/* =====================================================
+   MOBILE
+   ===================================================== */
+
+@media (max-width: 800px) {
+
+  .greetText {
+    font-size: 24px;
+  }
+
+  .profileName {
+    font-size: 48px;
+  }
+
+  .role {
+    font-size: 24px;
+    margin-bottom: 0px;
+  }
+
+  .aboutMe {
+    font-weight: 500;
+    font-size: 16px;
+  }
+
+}
