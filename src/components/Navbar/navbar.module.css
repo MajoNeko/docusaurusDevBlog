@@ -1,0 +1,297 @@
+
+/* =====================================================
+   COLOUR CONFIGURATION
+   Change colours here to update the entire application.
+   ===================================================== */
+
+:root {
+
+    /* MAIN COLOURS */
+    --color-background: #A7B9A5;
+    --color-primary: #266AD9;
+    --color-secondary: #FFFFFF;
+    --color-accent: #8FC5E8;
+
+    /* NAVIGATION */
+    --color-navbar-background: var(--color-background);
+    --color-mobile-navbar-background: var(--color-primary);
+    --color-mobile-menu-background: rgba(38, 107, 217, 0.92);
+
+    /* TEXT */
+    --color-text-primary: #FFFFFF;
+    --color-text-secondary: #333333;
+    --color-text-hover: #333333;
+
+    /* BUTTONS / INTERACTIVE ELEMENTS */
+    --color-button-primary: var(--color-primary);
+    --color-button-secondary: transparent;
+    --color-button-hover: var(--color-accent);
+
+    /* ICONS */
+    --color-icon: #FFFFFF;
+    --color-icon-hover: #333333;
+
+    /* EFFECTS */
+    --color-shadow: rgba(0, 0, 0, 0.1);
+    --color-overlay: rgba(38, 107, 217, 0.92);
+
+}
+
+/* =====================================================
+   GENERAL
+   ===================================================== */
+
+.sectionBackground {
+    background-color: var(--color-background);
+}
+
+
+/* =====================================================
+   DESKTOP NAVIGATION
+   ===================================================== */
+
+.navbar {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    height: 80px;
+    width: 100%;
+    z-index: 10;
+    top: 0;
+    background-color: var(--color-navbar-background);
+    position: fixed;
+}
+
+.hide {
+    transform: translateY(-100%);
+    transition: transform 0.3s ease-in-out;
+}
+
+.navbar,
+.mobileNav {
+    transition: transform 0.3s ease-in-out;
+}
+
+
+/* =====================================================
+   LOGO
+   ===================================================== */
+
+.logo {
+    text-decoration: none;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.logo:hover {
+    text-decoration: underline var(--color-secondary);
+}
+
+.logo img {
+    height: 2.6rem;
+    width: auto;
+}
+
+.logo span {
+    color: var(--color-text-primary);
+    font-weight: bold;
+    font-size: 24px;
+}
+
+
+/* =====================================================
+   NAVIGATION ITEMS
+   ===================================================== */
+
+.navItems {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    gap: 4rem;
+    padding-left: 0;
+}
+
+.navItems li {
+    text-decoration: none;
+    list-style: none;
+}
+
+.navItems li a {
+    color: var(--color-text-primary);
+    font-weight: bold;
+    font-size: 24px;
+}
+
+
+/* =====================================================
+   MOBILE NAVIGATION
+   ===================================================== */
+
+.mobileNav {
+    display: none;
+}
+
+.navLinks {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+
+/* =====================================================
+   BURGER BUTTON
+   ===================================================== */
+
+.burger {
+    display: none;
+    cursor: pointer;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.bar {
+    width: 25px;
+    height: 3px;
+    background-color: var(--color-icon);
+    transition: 0.3s;
+}
+
+
+/* =====================================================
+   LARGE SCREENS
+   ===================================================== */
+
+@media (min-width: 2000px) {
+
+    .navbar {
+        width: 100%;
+        max-width: 2000px;
+        right: 50%;
+        left: 50%;
+        transform: translateX(-50%);
+        position: relative;
+    }
+
+}
+
+
+/* =====================================================
+   TABLETS / SMALL DESKTOPS
+   ===================================================== */
+
+@media (max-width: 1200px) {
+
+    .logo span {
+        font-size: 18px;
+    }
+
+    .navItems li a {
+        font-size: 18px;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+   ===================================================== */
+
+@media (max-width: 800px) {
+
+    .navbar {
+        display: none;
+    }
+
+    .mobileNav {
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        height: 80px;
+        width: 100%;
+        z-index: 10;
+        top: 0;
+        position: fixed;
+        background-color: var(--color-mobile-navbar-background);
+        padding-right: 24px;
+        overflow-x: clip;
+    }
+
+    .logo span:hover {
+        color: var(--color-text-hover);
+    }
+
+    .burger {
+        display: flex;
+    }
+
+
+    /* MOBILE MENU */
+
+    .navLinks {
+        position: absolute;
+        top: 100%;
+        left: -24px;
+        right: -24px;
+        height: calc(100vh - 60px);
+        display: flex;
+        flex-direction: column;
+        background-color: var(--color-mobile-menu-background);
+        padding: 2rem;
+        padding-top: 30%;
+        gap: 1.5rem;
+        text-align: center;
+
+        transform: translateY(-150%);
+        transition: transform 0.3s ease-in-out;
+
+        box-shadow: 0 4px 6px var(--color-shadow);
+    }
+
+    .navLinks.open {
+        transform: translateY(0);
+    }
+
+
+    /* BURGER ANIMATION */
+
+    .active .bar:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+
+    .active .bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    .active .bar:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+
+
+    /* MOBILE MENU LINKS */
+
+    .navLinks li a {
+        text-decoration: none;
+        list-style: none;
+        color: var(--color-text-primary);
+        font-weight: 700;
+        font-size: 24px;
+    }
+
+    .navLinks li a:hover {
+        text-decoration: underline var(--color-text-hover);
+        color: var(--color-text-hover);
+    }
+
+
+    /* LOGO HOVER */
+
+    .logo:hover span {
+        color: var(--color-text-hover);
+        text-decoration: underline var(--color-text-hover);
+    }
+
+}
