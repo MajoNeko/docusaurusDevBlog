@@ -8,7 +8,7 @@ const Profile = () => {
         <div className={styles.profileTextContainer}>
             <span className={styles.greetText}>Hey there. <span className={styles.wave}>👋</span> I am</span>
             <h1 className={styles.profileName}>Rita Lima</h1>
-            <span className={styles.role}>Gameplay Programemr and Software Engineer</span>
+            <span className={styles.role}>Gameplay Programmer and Software Engineer</span>
 
             {/* Mobile view */}
             <img className={styles.profileImageMobile} src="img/profileRita.jpg" alt="profile-image" />
