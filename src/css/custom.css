@@ -5,6 +5,7 @@
  */
 
 /* You can override the default Infima variables here. */
+/*
 :root {
   --ifm-color-primary: #2e8555;
   --ifm-color-primary-dark: #29784c;
@@ -15,9 +16,10 @@
   --ifm-color-primary-lightest: #3cad6e;
   --ifm-code-font-size: 95%;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
-}
+}*/
 
 /* For readability concerns, you should choose a lighter palette in dark mode. */
+/*
 [data-theme='dark'] {
   --ifm-color-primary: #25c2a0;
   --ifm-color-primary-dark: #21af90;
@@ -27,4 +29,399 @@
   --ifm-color-primary-lighter: #32d8b4;
   --ifm-color-primary-lightest: #4fddbf;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+*/
+
+/**
+ * ============================================================
+ * GLOBAL DESIGN SYSTEM — PURPLE THEME
+ * ============================================================
+ *
+ * Central colour configuration for the entire Docusaurus site.
+ *
+ * Light theme: Elegant Purple
+ * Dark theme: Midnight Purple
+ *
+ * All CSS modules can reference these variables.
+ */
+
+
+/* ============================================================
+   1. LIGHT THEME — ELEGANT PURPLE
+   ============================================================ */
+
+:root {
+
+  /* ----------------------------------------------------------
+     BRAND COLOURS
+     ---------------------------------------------------------- */
+
+  --color-brand-primary: #321B3D;
+  --color-brand-secondary: #A7B9A5;
+  --color-brand-tertiary: #F5F0E7;
+  --color-brand-accent: #424044;
+
+
+  /* ----------------------------------------------------------
+     GLOBAL BACKGROUNDS
+     ---------------------------------------------------------- */
+
+  --color-background: #F5F0E7;
+  --color-background-secondary: #FFFFFF;
+  --color-background-tertiary: #EAE4EB;
+
+  --color-surface: #FFFFFF;
+  --color-surface-hover: #EAE4EB;
+
+
+  /* ----------------------------------------------------------
+     TEXT COLOURS
+     ---------------------------------------------------------- */
+
+  --color-text-primary: #321B3D;
+  --color-text-secondary: #424044;
+  --color-text-muted: #746C76;
+  --color-text-inverse: #FFFFFF;
+
+
+  /* ----------------------------------------------------------
+     PRIMARY BUTTONS
+     ---------------------------------------------------------- */
+
+  --color-button-primary-bg: #A7B9A5;
+  --color-button-primary-text: #321B3D;
+
+  --color-button-primary-hover-bg: #424044;
+  --color-button-primary-hover-text: #F5F0E7;
+
+  --color-button-primary-active-bg: #321B3D;
+  --color-button-primary-active-text: #F5F0E7;
+
+  --color-button-primary-disabled-bg: #D8D2D9;
+  --color-button-primary-disabled-text: #746C76;
+
+
+  /* ----------------------------------------------------------
+     SECONDARY BUTTONS
+     ---------------------------------------------------------- */
+
+  --color-button-secondary-bg: #321B3D;
+  --color-button-secondary-bg-transparent: rgba(50, 27, 61, 0.5);
+
+  --color-button-secondary-text: #F5F0E7;
+  --color-button-secondary-border: #F5F0E7;
+
+  --color-button-secondary-hover-bg: #424044;
+  --color-button-secondary-hover-text: #FFFFFF;
+
+
+  /* ----------------------------------------------------------
+     NAVIGATION
+     ---------------------------------------------------------- */
+
+  --color-navbar-bg: #321B3D;
+  --color-navbar-text: #F5F0E7;
+  --color-navbar-hover: #A7B9A5;
+
+  --color-mobile-menu-bg: #321B3D;
+  --color-mobile-menu-overlay: rgba(50, 27, 61, 0.95);
+
+
+  /* ----------------------------------------------------------
+     BORDERS AND DIVIDERS
+     ---------------------------------------------------------- */
+
+  --color-border: #D8CDD9;
+  --color-border-strong: #A7B9A5;
+  --color-divider: #D8CDD9;
+
+
+  /* ----------------------------------------------------------
+     INTERACTIVE STATES
+     ---------------------------------------------------------- */
+
+  --color-link: #70468A;
+  --color-link-hover: #321B3D;
+
+  --color-focus: #A7B9A5;
+  --color-selection: rgba(167, 185, 165, 0.35);
+
+
+  /* ----------------------------------------------------------
+     STATUS COLOURS
+     ---------------------------------------------------------- */
+
+  --color-success: #427A59;
+  --color-warning: #B77A30;
+  --color-error: #B74755;
+  --color-info: #627FAD;
+
+
+  /* ----------------------------------------------------------
+     EFFECTS
+     ---------------------------------------------------------- */
+
+  --color-shadow: rgba(50, 27, 61, 0.12);
+  --color-overlay: rgba(50, 27, 61, 0.65);
+
+
+  /* ----------------------------------------------------------
+     DOCUSAURUS / INFIMA INTEGRATION
+     ---------------------------------------------------------- */
+
+  --ifm-color-primary: #70468A;
+  --ifm-color-primary-dark: #633D79;
+  --ifm-color-primary-darker: #5B386F;
+  --ifm-color-primary-darkest: #492C59;
+
+  --ifm-color-primary-light: #80579A;
+  --ifm-color-primary-lighter: #906DA8;
+  --ifm-color-primary-lightest: #A78DBA;
+
+  --ifm-background-color: var(--color-background);
+  --ifm-background-surface-color: var(--color-surface);
+
+  --ifm-font-color-base: var(--color-text-primary);
+  --ifm-heading-color: var(--color-text-primary);
+
+  --ifm-link-color: var(--color-link);
+  --ifm-link-hover-color: var(--color-link-hover);
+
+  --ifm-navbar-background-color: var(--color-navbar-bg);
+  --ifm-navbar-link-color: var(--color-navbar-text);
+
+  --ifm-footer-background-color: var(--color-brand-primary);
+
+  --ifm-border-color: var(--color-border);
+
+  --ifm-code-font-size: 95%;
+
+  --docusaurus-highlighted-code-line-bg: rgba(50, 27, 61, 0.08);
+
+
+  /* ----------------------------------------------------------
+     GENERAL CONFIGURATION
+     ---------------------------------------------------------- */
+
+  --border-radius-small: 6px;
+  --border-radius-medium: 12px;
+  --border-radius-large: 30px;
+
+  --transition-fast: 0.2s ease-in-out;
+  --transition-normal: 0.3s ease-in-out;
+
+}
+
+
+/* ============================================================
+   2. DARK THEME — MIDNIGHT PURPLE
+   ============================================================ */
+
+[data-theme='dark'] {
+
+  /* ----------------------------------------------------------
+     BRAND COLOURS
+     ---------------------------------------------------------- */
+
+  --color-brand-primary: #171020;
+  --color-brand-secondary: #9B7ACB;
+  --color-brand-tertiary: #E8DFF2;
+  --color-brand-accent: #BBA1DA;
+
+
+  /* ----------------------------------------------------------
+     GLOBAL BACKGROUNDS
+     ---------------------------------------------------------- */
+
+  --color-background: #171020;
+  --color-background-secondary: #21172D;
+  --color-background-tertiary: #30213E;
+
+  --color-surface: #241A30;
+  --color-surface-hover: #382747;
+
+
+  /* ----------------------------------------------------------
+     TEXT COLOURS
+     ---------------------------------------------------------- */
+
+  --color-text-primary: #F5EFFA;
+  --color-text-secondary: #D2C3E2;
+  --color-text-muted: #AA9BB9;
+  --color-text-inverse: #171020;
+
+
+  /* ----------------------------------------------------------
+     PRIMARY BUTTONS
+     ---------------------------------------------------------- */
+
+  --color-button-primary-bg: #9B7ACB;
+  --color-button-primary-text: #171020;
+
+  --color-button-primary-hover-bg: #BBA1DA;
+  --color-button-primary-hover-text: #171020;
+
+  --color-button-primary-active-bg: #70468A;
+  --color-button-primary-active-text: #FFFFFF;
+
+  --color-button-primary-disabled-bg: #51425D;
+  --color-button-primary-disabled-text: #AA9BB9;
+
+
+  /* ----------------------------------------------------------
+     SECONDARY BUTTONS
+     ---------------------------------------------------------- */
+
+  --color-button-secondary-bg: #171020;
+  --color-button-secondary-bg-transparent: rgba(23, 16, 32, 0.5);
+
+  --color-button-secondary-text: #E8DFF2;
+  --color-button-secondary-border: #E8DFF2;
+
+  --color-button-secondary-hover-bg: #382747;
+  --color-button-secondary-hover-text: #FFFFFF;
+
+
+  /* ----------------------------------------------------------
+     NAVIGATION
+     ---------------------------------------------------------- */
+
+  --color-navbar-bg: #21172D;
+  --color-navbar-text: #F5EFFA;
+  --color-navbar-hover: #BBA1DA;
+
+  --color-mobile-menu-bg: #21172D;
+  --color-mobile-menu-overlay: rgba(23, 16, 32, 0.96);
+
+
+  /* ----------------------------------------------------------
+     BORDERS AND DIVIDERS
+     ---------------------------------------------------------- */
+
+  --color-border: #493653;
+  --color-border-strong: #9B7ACB;
+  --color-divider: #493653;
+
+
+  /* ----------------------------------------------------------
+     INTERACTIVE STATES
+     ---------------------------------------------------------- */
+
+  --color-link: #BBA1DA;
+  --color-link-hover: #D5BFF0;
+
+  --color-focus: #BBA1DA;
+  --color-selection: rgba(187, 161, 218, 0.25);
+
+
+  /* ----------------------------------------------------------
+     STATUS COLOURS
+     ---------------------------------------------------------- */
+
+  --color-success: #80C49A;
+  --color-warning: #E5B76F;
+  --color-error: #E58B98;
+  --color-info: #91B9E8;
+
+
+  /* ----------------------------------------------------------
+     EFFECTS
+     ---------------------------------------------------------- */
+
+  --color-shadow: rgba(0, 0, 0, 0.3);
+  --color-overlay: rgba(0, 0, 0, 0.75);
+
+
+  /* ----------------------------------------------------------
+     DOCUSAURUS / INFIMA INTEGRATION
+     ---------------------------------------------------------- */
+
+  --ifm-color-primary: #BBA1DA;
+  --ifm-color-primary-dark: #A98BCF;
+  --ifm-color-primary-darker: #9D7FC7;
+  --ifm-color-primary-darkest: #8060AC;
+
+  --ifm-color-primary-light: #C9B5E2;
+  --ifm-color-primary-lighter: #D5C5EA;
+  --ifm-color-primary-lightest: #E4D9F1;
+
+  --ifm-background-color: var(--color-background);
+  --ifm-background-surface-color: var(--color-surface);
+
+  --ifm-font-color-base: var(--color-text-primary);
+  --ifm-heading-color: var(--color-text-primary);
+
+  --ifm-link-color: var(--color-link);
+  --ifm-link-hover-color: var(--color-link-hover);
+
+  --ifm-navbar-background-color: var(--color-navbar-bg);
+  --ifm-navbar-link-color: var(--color-navbar-text);
+
+  --ifm-footer-background-color: var(--color-brand-primary);
+
+  --ifm-border-color: var(--color-border);
+
+  --docusaurus-highlighted-code-line-bg: rgba(187, 161, 218, 0.15);
+
+}
+
+
+/* ============================================================
+   3. GLOBAL ELEMENT STYLING
+   ============================================================ */
+
+html {
+  background-color: var(--color-background);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+}
+
+a {
+  color: var(--color-link);
+  transition: color var(--transition-fast);
+}
+
+a:hover {
+  color: var(--color-link-hover);
+}
+
+::selection {
+  background-color: var(--color-selection);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+
+/* ============================================================
+   4. GLOBAL BUTTON STYLING
+   ============================================================ */
+
+.button--primary {
+  background-color: var(--color-button-primary-bg);
+  color: var(--color-button-primary-text);
+  border-color: var(--color-button-primary-bg);
+}
+
+.button--primary:hover {
+  background-color: var(--color-button-primary-hover-bg);
+  color: var(--color-button-primary-hover-text);
+  border-color: var(--color-button-primary-hover-bg);
+}
+
+.button--secondary {
+  background-color: var(--color-button-secondary-bg);
+  color: var(--color-button-secondary-text);
+  border-color: var(--color-button-secondary-border);
+}
+
+.button--secondary:hover {
+  background-color: var(--color-button-secondary-hover-bg);
+  color: var(--color-button-secondary-hover-text);
 }
